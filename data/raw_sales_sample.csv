@@ -1,0 +1,1501 @@
+Order ID,Order Date,City,Category,Product,Quantity,Unit Price,Discount %,Net Amount,Channel
+ORD00001,2026-10-14,Pune,Home,Mixer,2,5200,10,9360.0,App
+ORD00002,2026-04-08,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00003,2026-04-06,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00004,2026-11-21,Pune,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00005,2026-03-22,Hyderabad,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00006,2026-04-08,Hyderabad,Electronics,Laptop,2,65000,15,110500.0,Store
+ORD00007,2026-08-14,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00008,2026-09-13,Pune,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00009,2026-07-28,Chennai,Fashion,Shoes,3,3500,0,10500.0,Store
+ORD00010,2026-09-20,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00011,2026-02-25,Hyderabad,Home,Mixer,2,5200,10,9360.0,Online
+ORD00012,2026-04-20,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00013,2026-08-03,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00014,2026-06-09,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00015,2026-02-21,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00016,2026-04-07,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00017,2026-03-01,Hyderabad,Home,Mixer,1,5200,0,5200.0,Store
+ORD00018,2026-06-05,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00019,2026-11-05,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD00020,2026-08-15,Chennai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00021,2026-02-07,Mumbai,Home,Mixer,1,5200,0,5200.0,App
+ORD00022,2026-01-08,Mumbai,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00023,2026-10-28,Bengaluru,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00024,2026-11-18,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00025,2026-03-23,Bengaluru,Electronics,Phone,2,28000,15,47600.0,App
+ORD00026,2026-09-05,Hyderabad,Home,Mixer,1,5200,10,4680.0,Online
+ORD00027,2026-01-20,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00028,2026-05-12,Pune,Home,Mixer,1,5200,15,4420.0,Store
+ORD00029,2026-03-31,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00030,2026-10-14,Mumbai,Home,Mixer,1,5200,15,4420.0,Online
+ORD00031,2026-04-19,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD00032,2026-07-30,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00033,2026-07-08,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00034,2026-08-19,Mumbai,Electronics,Phone,3,28000,15,71400.0,Online
+ORD00035,2026-01-18,Chennai,Grocery,Rice 10kg,3,850,10,2295.0,App
+ORD00036,2026-01-18,Pune,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00037,2026-06-13,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00038,2026-07-08,Chennai,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD00039,2026-08-31,Hyderabad,Electronics,Laptop,2,65000,10,117000.0,Store
+ORD00040,2026-01-08,Pune,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00041,2026-11-08,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00042,2026-06-19,Pune,Home,Mixer,1,5200,15,4420.0,Store
+ORD00043,2026-10-05,Hyderabad,Home,Mixer,1,5200,15,4420.0,Store
+ORD00044,2026-02-14,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00045,2026-09-06,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00046,2026-11-10,Chennai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00047,2026-09-13,Pune,Home,Mixer,2,5200,5,9880.0,App
+ORD00048,2026-04-12,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00049,2026-10-26,Bengaluru,Electronics,Phone,3,28000,0,84000.0,Online
+ORD00050,2026-06-29,Hyderabad,Home,Mixer,2,5200,0,10400.0,Store
+ORD00051,2026-02-27,Bengaluru,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00052,2026-11-17,Mumbai,Home,Mixer,1,5200,5,4940.0,Store
+ORD00053,2026-02-08,Mumbai,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD00054,2026-10-20,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00055,2026-07-27,Chennai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00056,2026-01-25,Pune,Electronics,Phone,3,28000,0,84000.0,Online
+ORD00057,2026-11-24,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD00058,2026-05-12,Pune,Home,Mixer,1,5200,0,5200.0,App
+ORD00059,2026-04-02,Mumbai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00060,2026-09-14,Pune,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00061,2026-02-14,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00062,2026-04-11,Pune,Home,Mixer,1,5200,0,5200.0,App
+ORD00063,2026-09-15,Pune,Grocery,Rice 10kg,2,850,5,1615.0,Store
+ORD00064,2026-02-20,Bengaluru,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00065,2026-02-14,Chennai,Home,Mixer,3,5200,15,13260.0,Store
+ORD00066,2026-06-28,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00067,2026-08-04,Hyderabad,Grocery,Rice 10kg,2,850,10,1530.0,Online
+ORD00068,2026-08-08,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Store
+ORD00069,2026-08-29,Mumbai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00070,2026-09-10,Bengaluru,Home,Mixer,1,5200,0,5200.0,Store
+ORD00071,2026-10-14,Bengaluru,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00072,2026-10-14,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00073,2026-03-14,Chennai,Fashion,Shoes,3,3500,15,8925.0,App
+ORD00074,2026-04-13,Mumbai,Home,Mixer,1,5200,0,5200.0,Online
+ORD00075,2026-07-13,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00076,2026-10-16,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00077,2026-08-23,Chennai,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00078,2026-09-10,Pune,Home,Mixer,1,5200,10,4680.0,App
+ORD00079,2026-02-25,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00080,2026-01-12,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00081,2026-06-14,Mumbai,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00082,2026-09-13,Mumbai,Electronics,Laptop,2,65000,0,130000.0,App
+ORD00083,2026-04-12,Hyderabad,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00084,2026-09-29,Bengaluru,Home,Mixer,1,5200,15,4420.0,App
+ORD00085,2026-11-23,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00086,2026-03-11,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00087,2026-06-11,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD00088,2026-03-10,Hyderabad,Electronics,Laptop,2,65000,0,130000.0,Store
+ORD00089,2026-02-19,Mumbai,Home,Mixer,1,5200,10,4680.0,App
+ORD00090,2026-04-13,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00091,2026-07-03,Hyderabad,Grocery,Rice 10kg,2,850,5,1615.0,App
+ORD00092,2026-11-21,Bengaluru,Grocery,Rice 10kg,2,850,15,1445.0,Online
+ORD00093,2026-02-24,Mumbai,Home,Mixer,1,5200,15,4420.0,App
+ORD00094,2026-09-04,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00095,2026-03-22,Mumbai,Electronics,Phone,3,28000,0,84000.0,Online
+ORD00096,2026-08-25,Chennai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00097,2026-08-07,Bengaluru,Home,Mixer,1,5200,10,4680.0,App
+ORD00098,2026-01-07,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00099,2026-08-21,Pune,Home,Mixer,1,5200,5,4940.0,Online
+ORD00100,2026-03-26,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00101,2026-10-19,Mumbai,Home,Mixer,1,5200,15,4420.0,Store
+ORD00102,2026-05-24,Pune,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD00103,2026-10-03,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00104,2026-04-05,Chennai,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00105,2026-01-06,Hyderabad,Electronics,Laptop,2,65000,15,110500.0,Online
+ORD00106,2026-06-03,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00107,2026-02-09,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00108,2026-07-22,Hyderabad,Electronics,Laptop,3,65000,0,195000.0,App
+ORD00109,2026-05-02,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00110,2026-07-12,Chennai,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00111,2026-10-09,Mumbai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00112,2026-11-23,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00113,2026-07-17,Pune,Electronics,Laptop,3,65000,0,195000.0,Store
+ORD00114,2026-09-11,Hyderabad,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00115,2026-08-04,Mumbai,Home,Mixer,1,5200,10,4680.0,Store
+ORD00116,2026-09-29,Mumbai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00117,2026-01-14,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00118,2026-07-29,Hyderabad,Electronics,Phone,2,28000,10,50400.0,Store
+ORD00119,2026-01-26,Hyderabad,Home,Mixer,1,5200,5,4940.0,Online
+ORD00120,2026-09-02,Hyderabad,Home,Mixer,1,5200,0,5200.0,App
+ORD00121,2026-08-28,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00122,2026-01-26,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00123,2026-07-02,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00124,2026-08-02,Mumbai,Electronics,Phone,1,28000,5,26600.0,App
+ORD00125,2026-07-06,Bengaluru,Home,Mixer,2,5200,15,8840.0,Store
+ORD00126,2026-05-03,Chennai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00127,2026-07-03,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00128,2026-04-08,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00129,2026-04-11,Hyderabad,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD00130,2026-05-13,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00131,2026-10-05,Bengaluru,Electronics,Phone,1,28000,0,28000.0,App
+ORD00132,2026-11-20,Pune,Electronics,Phone,3,28000,10,75600.0,Store
+ORD00133,2026-06-23,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00134,2026-11-16,Pune,Home,Mixer,2,5200,0,10400.0,Store
+ORD00135,2026-07-19,Bengaluru,Fashion,Shoes,2,3500,5,6650.0,App
+ORD00136,2026-06-16,Pune,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00137,2026-10-25,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00138,2026-08-10,Pune,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00139,2026-02-08,Hyderabad,Electronics,Laptop,1,65000,15,55250.0,App
+ORD00140,2026-09-11,Chennai,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD00141,2026-07-03,Chennai,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00142,2026-08-14,Pune,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00143,2026-08-23,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00144,2026-07-05,Chennai,Electronics,Laptop,2,65000,0,130000.0,App
+ORD00145,2026-10-27,Mumbai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00146,2026-10-04,Mumbai,Home,Mixer,1,5200,15,4420.0,Online
+ORD00147,2026-02-15,Hyderabad,Electronics,Phone,2,28000,5,53200.0,Online
+ORD00148,2026-01-30,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00149,2026-02-02,Mumbai,Home,Mixer,1,5200,5,4940.0,Online
+ORD00150,2026-02-11,Chennai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00151,2026-11-21,Pune,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00152,2026-09-08,Chennai,Electronics,Phone,2,28000,15,47600.0,Store
+ORD00153,2026-06-29,Bengaluru,Home,Mixer,1,5200,5,4940.0,Store
+ORD00154,2026-10-03,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD00155,2026-06-28,Hyderabad,Home,Mixer,2,5200,10,9360.0,Store
+ORD00156,2026-11-24,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00157,2026-08-04,Bengaluru,Home,Mixer,2,5200,0,10400.0,App
+ORD00158,2026-03-27,Pune,Home,Mixer,1,5200,10,4680.0,App
+ORD00159,2026-05-21,Pune,Fashion,Shoes,3,3500,0,10500.0,Store
+ORD00160,2026-06-05,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00161,2026-10-27,Chennai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00162,2026-04-05,Bengaluru,Electronics,Phone,1,28000,15,23800.0,App
+ORD00163,2026-11-01,Bengaluru,Home,Mixer,1,5200,10,4680.0,Store
+ORD00164,2026-03-30,Mumbai,Home,Mixer,2,5200,5,9880.0,App
+ORD00165,2026-05-14,Chennai,Home,Mixer,1,5200,10,4680.0,App
+ORD00166,2026-02-17,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00167,2026-03-10,Mumbai,Electronics,Phone,2,28000,10,50400.0,App
+ORD00168,2026-01-30,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00169,2026-08-19,Mumbai,Fashion,Shoes,2,3500,10,6300.0,Online
+ORD00170,2026-03-22,Chennai,Home,Mixer,2,5200,0,10400.0,App
+ORD00171,2026-11-23,Chennai,Electronics,Phone,2,28000,15,47600.0,App
+ORD00172,2026-01-28,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00173,2026-03-07,Mumbai,Electronics,Phone,1,28000,5,26600.0,App
+ORD00174,2026-02-19,Hyderabad,Grocery,Rice 10kg,2,850,10,1530.0,App
+ORD00175,2026-10-06,Hyderabad,Grocery,Rice 10kg,2,850,5,1615.0,Online
+ORD00176,2026-04-09,Pune,Home,Mixer,2,5200,0,10400.0,Online
+ORD00177,2026-10-06,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00178,2026-06-09,Chennai,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00179,2026-07-04,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00180,2026-08-25,Pune,Home,Mixer,2,5200,0,10400.0,Online
+ORD00181,2026-09-01,Hyderabad,Home,Mixer,1,5200,15,4420.0,Store
+ORD00182,2026-04-16,Chennai,Electronics,Laptop,2,65000,0,130000.0,App
+ORD00183,2026-10-04,Pune,Home,Mixer,2,5200,5,9880.0,App
+ORD00184,2026-05-12,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00185,2026-05-21,Pune,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00186,2026-02-22,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00187,2026-04-03,Pune,Electronics,Phone,1,28000,0,28000.0,App
+ORD00188,2026-02-21,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00189,2026-02-07,Mumbai,Home,Mixer,1,5200,10,4680.0,Online
+ORD00190,2026-03-17,Pune,Electronics,Phone,2,28000,10,50400.0,Store
+ORD00191,2026-11-15,Mumbai,Home,Mixer,1,5200,10,4680.0,App
+ORD00192,2026-05-06,Mumbai,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00193,2026-06-19,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00194,2026-07-13,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00195,2026-03-23,Chennai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00196,2026-06-30,Bengaluru,Electronics,Phone,1,28000,15,23800.0,App
+ORD00197,2026-09-22,Mumbai,Electronics,Phone,3,28000,0,84000.0,Online
+ORD00198,2026-02-12,Mumbai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00199,2026-06-18,Chennai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00200,2026-08-20,Bengaluru,Electronics,Laptop,3,65000,0,195000.0,App
+ORD00201,2026-10-07,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00202,2026-11-04,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00203,2026-05-04,Bengaluru,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD00204,2026-10-08,Hyderabad,Grocery,Rice 10kg,2,850,10,1530.0,Store
+ORD00205,2026-03-12,Mumbai,Electronics,Phone,1,28000,10,25200.0,App
+ORD00206,2026-03-23,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00207,2026-07-17,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00208,2026-03-09,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00209,2026-03-16,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00210,2026-06-26,Mumbai,Home,Mixer,1,5200,15,4420.0,Store
+ORD00211,2026-09-06,Pune,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00212,2026-10-17,Chennai,Electronics,Laptop,1,65000,15,55250.0,App
+ORD00213,2026-08-10,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00214,2026-11-12,Mumbai,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00215,2026-10-31,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00216,2026-09-15,Pune,Electronics,Phone,2,28000,0,56000.0,App
+ORD00217,2026-09-27,Chennai,Electronics,Laptop,2,65000,15,110500.0,App
+ORD00218,2026-05-01,Mumbai,Home,Mixer,2,5200,5,9880.0,Store
+ORD00219,2026-03-26,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00220,2026-02-20,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00221,2026-08-21,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00222,2026-03-30,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00223,2026-07-02,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00224,2026-08-21,Chennai,Electronics,Laptop,2,65000,5,123500.0,Store
+ORD00225,2026-08-30,Chennai,Electronics,Phone,2,28000,0,56000.0,App
+ORD00226,2026-04-11,Pune,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD00227,2026-11-22,Bengaluru,Electronics,Phone,2,28000,15,47600.0,App
+ORD00228,2026-04-09,Hyderabad,Electronics,Phone,3,28000,0,84000.0,Store
+ORD00229,2026-05-21,Chennai,Fashion,Shoes,2,3500,0,7000.0,App
+ORD00230,2026-08-01,Chennai,Home,Mixer,1,5200,0,5200.0,Online
+ORD00231,2026-05-18,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00232,2026-05-20,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00233,2026-04-28,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD00234,2026-11-24,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00235,2026-02-07,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00236,2026-05-26,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00237,2026-05-26,Bengaluru,Electronics,Phone,3,28000,0,84000.0,Online
+ORD00238,2026-10-08,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00239,2026-10-27,Hyderabad,Home,Mixer,1,5200,10,4680.0,Online
+ORD00240,2026-10-12,Chennai,Electronics,Laptop,2,65000,5,123500.0,App
+ORD00241,2026-01-17,Mumbai,Home,Mixer,1,5200,15,4420.0,App
+ORD00242,2026-03-31,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00243,2026-05-01,Chennai,Home,Mixer,1,5200,15,4420.0,App
+ORD00244,2026-05-13,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00245,2026-05-14,Hyderabad,Home,Mixer,1,5200,15,4420.0,App
+ORD00246,2026-04-03,Hyderabad,Home,Mixer,1,5200,15,4420.0,App
+ORD00247,2026-08-11,Hyderabad,Home,Mixer,1,5200,5,4940.0,Online
+ORD00248,2026-04-02,Mumbai,Electronics,Laptop,1,65000,15,55250.0,App
+ORD00249,2026-11-16,Pune,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00250,2026-11-15,Mumbai,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD00251,2026-09-19,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD00252,2026-11-02,Chennai,Home,Mixer,2,5200,0,10400.0,Store
+ORD00253,2026-07-06,Bengaluru,Home,Mixer,1,5200,0,5200.0,Store
+ORD00254,2026-03-10,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00255,2026-01-02,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00256,2026-10-12,Hyderabad,Home,Mixer,1,5200,10,4680.0,Online
+ORD00257,2026-04-28,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00258,2026-08-25,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00259,2026-11-09,Pune,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00260,2026-06-25,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00261,2026-04-20,Bengaluru,Home,Mixer,1,5200,0,5200.0,Store
+ORD00262,2026-05-07,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00263,2026-07-24,Chennai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00264,2026-09-08,Pune,Home,Mixer,3,5200,0,15600.0,Online
+ORD00265,2026-07-16,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00266,2026-11-14,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00267,2026-10-18,Chennai,Home,Mixer,3,5200,0,15600.0,Online
+ORD00268,2026-01-30,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00269,2026-01-11,Pune,Electronics,Laptop,3,65000,10,175500.0,Online
+ORD00270,2026-06-16,Hyderabad,Home,Mixer,1,5200,15,4420.0,Store
+ORD00271,2026-11-08,Bengaluru,Home,Mixer,1,5200,0,5200.0,Online
+ORD00272,2026-11-01,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00273,2026-09-03,Mumbai,Home,Mixer,1,5200,0,5200.0,App
+ORD00274,2026-05-14,Pune,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00275,2026-05-24,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00276,2026-09-22,Hyderabad,Home,Mixer,2,5200,0,10400.0,Store
+ORD00277,2026-06-26,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00278,2026-10-17,Hyderabad,Home,Mixer,1,5200,5,4940.0,Online
+ORD00279,2026-06-30,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD00280,2026-02-16,Pune,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00281,2026-09-08,Chennai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00282,2026-04-24,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00283,2026-06-29,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00284,2026-08-05,Mumbai,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00285,2026-06-07,Pune,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD00286,2026-02-02,Hyderabad,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD00287,2026-10-27,Chennai,Home,Mixer,1,5200,5,4940.0,Online
+ORD00288,2026-01-19,Mumbai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00289,2026-04-06,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00290,2026-01-16,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00291,2026-11-14,Pune,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00292,2026-02-04,Pune,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00293,2026-03-11,Chennai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00294,2026-08-31,Mumbai,Fashion,Shoes,3,3500,0,10500.0,Online
+ORD00295,2026-04-27,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00296,2026-10-06,Bengaluru,Electronics,Laptop,3,65000,0,195000.0,App
+ORD00297,2026-10-08,Chennai,Home,Mixer,1,5200,15,4420.0,Store
+ORD00298,2026-02-23,Bengaluru,Fashion,Shoes,2,3500,5,6650.0,App
+ORD00299,2026-03-22,Bengaluru,Home,Mixer,3,5200,0,15600.0,Store
+ORD00300,2026-09-09,Chennai,Grocery,Rice 10kg,2,850,5,1615.0,Store
+ORD00301,2026-07-07,Pune,Fashion,Shoes,2,3500,15,5950.0,Online
+ORD00302,2026-07-05,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00303,2026-02-02,Chennai,Electronics,Phone,3,28000,0,84000.0,Online
+ORD00304,2026-09-20,Hyderabad,Home,Mixer,2,5200,10,9360.0,Online
+ORD00305,2026-07-31,Chennai,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD00306,2026-09-17,Chennai,Home,Mixer,2,5200,10,9360.0,App
+ORD00307,2026-07-08,Bengaluru,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD00308,2026-10-16,Pune,Electronics,Phone,2,28000,15,47600.0,App
+ORD00309,2026-11-15,Bengaluru,Electronics,Phone,2,28000,5,53200.0,Online
+ORD00310,2026-07-12,Bengaluru,Electronics,Phone,1,28000,5,26600.0,App
+ORD00311,2026-01-08,Chennai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00312,2026-08-03,Pune,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00313,2026-01-25,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00314,2026-07-02,Pune,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00315,2026-10-05,Chennai,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD00316,2026-08-13,Bengaluru,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD00317,2026-07-28,Pune,Grocery,Rice 10kg,2,850,15,1445.0,App
+ORD00318,2026-10-07,Pune,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00319,2026-10-12,Pune,Electronics,Laptop,3,65000,5,185250.0,Store
+ORD00320,2026-03-19,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00321,2026-03-15,Chennai,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00322,2026-02-11,Mumbai,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00323,2026-01-27,Chennai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00324,2026-01-03,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00325,2026-09-05,Mumbai,Home,Mixer,1,5200,5,4940.0,Store
+ORD00326,2026-01-30,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00327,2026-04-07,Pune,Fashion,Shoes,3,3500,0,10500.0,App
+ORD00328,2026-04-01,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD00329,2026-05-19,Chennai,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00330,2026-08-27,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00331,2026-09-27,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00332,2026-09-30,Pune,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00333,2026-05-09,Hyderabad,Home,Mixer,2,5200,15,8840.0,Online
+ORD00334,2026-03-14,Chennai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00335,2026-07-06,Chennai,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00336,2026-02-04,Mumbai,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD00337,2026-06-21,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00338,2026-10-07,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00339,2026-03-21,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00340,2026-01-05,Pune,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00341,2026-10-03,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD00342,2026-02-04,Mumbai,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00343,2026-08-31,Pune,Home,Mixer,3,5200,0,15600.0,Store
+ORD00344,2026-05-20,Chennai,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00345,2026-09-26,Pune,Fashion,Shoes,3,3500,0,10500.0,App
+ORD00346,2026-04-19,Pune,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00347,2026-09-16,Hyderabad,Home,Mixer,3,5200,0,15600.0,App
+ORD00348,2026-08-12,Pune,Home,Mixer,1,5200,10,4680.0,App
+ORD00349,2026-07-12,Hyderabad,Electronics,Phone,1,28000,15,23800.0,App
+ORD00350,2026-09-28,Chennai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00351,2026-11-01,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00352,2026-06-18,Chennai,Home,Mixer,3,5200,15,13260.0,Online
+ORD00353,2026-10-10,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD00354,2026-04-06,Hyderabad,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00355,2026-05-09,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00356,2026-05-09,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00357,2026-01-08,Pune,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD00358,2026-02-07,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00359,2026-09-12,Hyderabad,Electronics,Laptop,2,65000,15,110500.0,Online
+ORD00360,2026-04-02,Chennai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00361,2026-03-02,Pune,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00362,2026-08-27,Hyderabad,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD00363,2026-09-30,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00364,2026-07-13,Chennai,Home,Mixer,1,5200,5,4940.0,App
+ORD00365,2026-11-05,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00366,2026-10-25,Chennai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00367,2026-06-26,Chennai,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00368,2026-02-05,Chennai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00369,2026-03-16,Pune,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00370,2026-07-29,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00371,2026-06-27,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00372,2026-03-02,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD00373,2026-04-26,Bengaluru,Home,Mixer,3,5200,10,14040.0,App
+ORD00374,2026-11-04,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00375,2026-05-25,Chennai,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00376,2026-11-09,Chennai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00377,2026-05-09,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00378,2026-02-23,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00379,2026-07-06,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00380,2026-01-12,Pune,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00381,2026-03-29,Pune,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00382,2026-02-01,Pune,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD00383,2026-10-05,Hyderabad,Electronics,Phone,2,28000,0,56000.0,Store
+ORD00384,2026-04-22,Bengaluru,Home,Mixer,1,5200,15,4420.0,Store
+ORD00385,2026-03-15,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00386,2026-11-15,Pune,Electronics,Phone,2,28000,5,53200.0,Online
+ORD00387,2026-08-28,Chennai,Home,Mixer,1,5200,5,4940.0,Online
+ORD00388,2026-06-29,Mumbai,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00389,2026-06-04,Hyderabad,Electronics,Laptop,3,65000,15,165750.0,Online
+ORD00390,2026-05-02,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00391,2026-05-31,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00392,2026-08-27,Mumbai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00393,2026-10-13,Hyderabad,Electronics,Phone,1,28000,0,28000.0,App
+ORD00394,2026-03-15,Bengaluru,Electronics,Phone,3,28000,15,71400.0,Store
+ORD00395,2026-11-10,Pune,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00396,2026-03-20,Pune,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00397,2026-09-29,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00398,2026-10-06,Pune,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00399,2026-02-10,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00400,2026-06-18,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD00401,2026-09-14,Pune,Grocery,Rice 10kg,3,850,0,2550.0,App
+ORD00402,2026-05-17,Bengaluru,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD00403,2026-08-08,Chennai,Electronics,Laptop,2,65000,10,117000.0,App
+ORD00404,2026-06-20,Chennai,Home,Mixer,1,5200,0,5200.0,App
+ORD00405,2026-03-25,Chennai,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00406,2026-02-20,Chennai,Electronics,Phone,2,28000,0,56000.0,Store
+ORD00407,2026-04-28,Pune,Home,Mixer,1,5200,15,4420.0,App
+ORD00408,2026-07-11,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00409,2026-07-02,Mumbai,Grocery,Rice 10kg,3,850,5,2422.5,App
+ORD00410,2026-06-04,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00411,2026-09-12,Hyderabad,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00412,2026-05-10,Chennai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00413,2026-05-27,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00414,2026-05-09,Bengaluru,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00415,2026-11-25,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00416,2026-02-12,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD00417,2026-10-24,Pune,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00418,2026-03-30,Bengaluru,Electronics,Laptop,2,65000,10,117000.0,Store
+ORD00419,2026-08-12,Chennai,Home,Mixer,2,5200,10,9360.0,App
+ORD00420,2026-03-01,Mumbai,Electronics,Laptop,3,65000,5,185250.0,App
+ORD00421,2026-03-02,Hyderabad,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00422,2026-08-01,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00423,2026-08-30,Pune,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00424,2026-09-10,Mumbai,Home,Mixer,1,5200,10,4680.0,Store
+ORD00425,2026-10-09,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Store
+ORD00426,2026-01-08,Chennai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00427,2026-09-24,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00428,2026-07-03,Pune,Home,Mixer,2,5200,0,10400.0,App
+ORD00429,2026-06-17,Bengaluru,Home,Mixer,1,5200,10,4680.0,App
+ORD00430,2026-06-29,Hyderabad,Fashion,Shoes,2,3500,15,5950.0,Store
+ORD00431,2026-05-11,Pune,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00432,2026-10-14,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00433,2026-09-07,Mumbai,Home,Mixer,1,5200,0,5200.0,Online
+ORD00434,2026-09-14,Chennai,Fashion,Shoes,2,3500,0,7000.0,App
+ORD00435,2026-10-10,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00436,2026-06-04,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00437,2026-11-09,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00438,2026-07-08,Hyderabad,Electronics,Phone,1,28000,5,26600.0,App
+ORD00439,2026-11-08,Hyderabad,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD00440,2026-01-11,Chennai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00441,2026-10-15,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00442,2026-05-26,Bengaluru,Electronics,Laptop,2,65000,15,110500.0,Store
+ORD00443,2026-10-06,Hyderabad,Electronics,Phone,2,28000,15,47600.0,App
+ORD00444,2026-10-01,Chennai,Electronics,Phone,2,28000,15,47600.0,Store
+ORD00445,2026-08-07,Mumbai,Electronics,Laptop,3,65000,5,185250.0,Online
+ORD00446,2026-08-20,Bengaluru,Home,Mixer,1,5200,5,4940.0,App
+ORD00447,2026-05-19,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00448,2026-02-26,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00449,2026-10-17,Chennai,Electronics,Laptop,3,65000,0,195000.0,Store
+ORD00450,2026-03-14,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00451,2026-10-20,Mumbai,Home,Mixer,1,5200,15,4420.0,Online
+ORD00452,2026-09-27,Mumbai,Home,Mixer,1,5200,0,5200.0,App
+ORD00453,2026-11-10,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00454,2026-09-06,Hyderabad,Electronics,Phone,1,28000,10,25200.0,App
+ORD00455,2026-02-15,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00456,2026-05-20,Bengaluru,Electronics,Phone,3,28000,15,71400.0,Store
+ORD00457,2026-11-08,Mumbai,Electronics,Laptop,1,65000,15,55250.0,App
+ORD00458,2026-06-11,Mumbai,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00459,2026-02-25,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00460,2026-03-18,Mumbai,Electronics,Laptop,2,65000,15,110500.0,App
+ORD00461,2026-01-01,Pune,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00462,2026-06-29,Pune,Home,Mixer,1,5200,5,4940.0,Online
+ORD00463,2026-05-15,Mumbai,Electronics,Phone,1,28000,5,26600.0,App
+ORD00464,2026-09-24,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00465,2026-04-13,Pune,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00466,2026-06-20,Chennai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00467,2026-10-22,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00468,2026-02-03,Bengaluru,Electronics,Phone,1,28000,5,26600.0,App
+ORD00469,2026-05-07,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00470,2026-04-22,Bengaluru,Home,Mixer,1,5200,15,4420.0,Store
+ORD00471,2026-02-05,Bengaluru,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00472,2026-06-23,Pune,Electronics,Phone,3,28000,0,84000.0,Store
+ORD00473,2026-10-31,Pune,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00474,2026-09-13,Pune,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00475,2026-02-04,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00476,2026-03-12,Chennai,Fashion,Shoes,3,3500,0,10500.0,Online
+ORD00477,2026-05-02,Pune,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00478,2026-03-03,Hyderabad,Fashion,Shoes,3,3500,0,10500.0,Online
+ORD00479,2026-01-26,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00480,2026-05-21,Mumbai,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00481,2026-05-15,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Online
+ORD00482,2026-06-08,Bengaluru,Electronics,Laptop,3,65000,15,165750.0,Online
+ORD00483,2026-11-23,Pune,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00484,2026-06-29,Pune,Home,Mixer,1,5200,10,4680.0,Online
+ORD00485,2026-03-17,Pune,Electronics,Phone,3,28000,0,84000.0,App
+ORD00486,2026-10-06,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD00487,2026-04-19,Bengaluru,Home,Mixer,3,5200,0,15600.0,Store
+ORD00488,2026-11-10,Hyderabad,Home,Mixer,1,5200,10,4680.0,Online
+ORD00489,2026-01-08,Chennai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00490,2026-10-15,Chennai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00491,2026-03-27,Mumbai,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00492,2026-08-08,Chennai,Home,Mixer,1,5200,10,4680.0,Store
+ORD00493,2026-04-30,Bengaluru,Home,Mixer,1,5200,15,4420.0,Store
+ORD00494,2026-10-15,Bengaluru,Grocery,Rice 10kg,3,850,5,2422.5,App
+ORD00495,2026-05-01,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00496,2026-05-26,Chennai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00497,2026-02-27,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00498,2026-09-12,Mumbai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00499,2026-08-25,Pune,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD00500,2026-02-01,Chennai,Home,Mixer,1,5200,0,5200.0,App
+ORD00501,2026-01-26,Bengaluru,Home,Mixer,1,5200,0,5200.0,App
+ORD00502,2026-01-22,Hyderabad,Home,Mixer,1,5200,15,4420.0,Store
+ORD00503,2026-10-12,Pune,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00504,2026-05-29,Mumbai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00505,2026-04-21,Chennai,Electronics,Phone,1,28000,10,25200.0,App
+ORD00506,2026-05-07,Chennai,Electronics,Phone,2,28000,5,53200.0,Online
+ORD00507,2026-09-01,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00508,2026-06-25,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00509,2026-03-23,Pune,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00510,2026-04-06,Mumbai,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00511,2026-01-30,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00512,2026-05-16,Bengaluru,Grocery,Rice 10kg,3,850,10,2295.0,Store
+ORD00513,2026-01-21,Pune,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00514,2026-11-13,Mumbai,Electronics,Phone,2,28000,0,56000.0,Store
+ORD00515,2026-08-27,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00516,2026-02-22,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00517,2026-10-25,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00518,2026-05-24,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00519,2026-10-02,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00520,2026-10-25,Chennai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00521,2026-06-23,Chennai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00522,2026-08-01,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00523,2026-08-08,Mumbai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00524,2026-05-09,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00525,2026-04-07,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00526,2026-10-10,Chennai,Electronics,Phone,3,28000,15,71400.0,Store
+ORD00527,2026-01-30,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00528,2026-05-10,Mumbai,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00529,2026-05-18,Pune,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00530,2026-09-13,Pune,Home,Mixer,1,5200,0,5200.0,App
+ORD00531,2026-11-12,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00532,2026-01-29,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00533,2026-07-20,Hyderabad,Electronics,Laptop,2,65000,15,110500.0,Online
+ORD00534,2026-09-07,Hyderabad,Electronics,Phone,3,28000,5,79800.0,Store
+ORD00535,2026-01-12,Mumbai,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00536,2026-04-09,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00537,2026-07-07,Pune,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00538,2026-04-19,Chennai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00539,2026-08-22,Pune,Electronics,Laptop,2,65000,15,110500.0,App
+ORD00540,2026-09-16,Hyderabad,Home,Mixer,3,5200,10,14040.0,App
+ORD00541,2026-06-01,Mumbai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00542,2026-08-11,Bengaluru,Home,Mixer,1,5200,5,4940.0,App
+ORD00543,2026-10-04,Mumbai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00544,2026-01-09,Pune,Home,Mixer,2,5200,5,9880.0,Store
+ORD00545,2026-11-11,Chennai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00546,2026-01-31,Bengaluru,Home,Mixer,1,5200,0,5200.0,App
+ORD00547,2026-02-04,Chennai,Home,Mixer,1,5200,5,4940.0,App
+ORD00548,2026-05-09,Pune,Home,Mixer,1,5200,15,4420.0,App
+ORD00549,2026-01-13,Chennai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00550,2026-01-12,Chennai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00551,2026-06-17,Pune,Home,Mixer,1,5200,10,4680.0,Store
+ORD00552,2026-03-16,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD00553,2026-10-13,Hyderabad,Grocery,Rice 10kg,3,850,15,2167.5,Store
+ORD00554,2026-08-10,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00555,2026-03-28,Pune,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00556,2026-03-16,Mumbai,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00557,2026-07-11,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00558,2026-05-08,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00559,2026-04-08,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00560,2026-01-15,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00561,2026-07-05,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00562,2026-01-15,Chennai,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00563,2026-07-03,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00564,2026-03-18,Pune,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00565,2026-04-04,Pune,Electronics,Phone,2,28000,0,56000.0,Store
+ORD00566,2026-06-28,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00567,2026-01-31,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00568,2026-10-26,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD00569,2026-09-09,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00570,2026-01-11,Bengaluru,Home,Mixer,2,5200,15,8840.0,App
+ORD00571,2026-01-23,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00572,2026-04-24,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00573,2026-05-08,Chennai,Electronics,Laptop,3,65000,5,185250.0,Online
+ORD00574,2026-07-06,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00575,2026-02-27,Pune,Electronics,Phone,1,28000,0,28000.0,App
+ORD00576,2026-04-08,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00577,2026-05-06,Chennai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00578,2026-08-28,Mumbai,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00579,2026-01-12,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00580,2026-11-14,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00581,2026-08-25,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00582,2026-10-11,Bengaluru,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00583,2026-05-07,Mumbai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00584,2026-10-12,Mumbai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00585,2026-09-30,Bengaluru,Electronics,Laptop,3,65000,0,195000.0,Store
+ORD00586,2026-08-18,Mumbai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00587,2026-01-29,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00588,2026-09-13,Mumbai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00589,2026-11-20,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00590,2026-11-06,Chennai,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00591,2026-09-25,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00592,2026-03-26,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00593,2026-03-25,Chennai,Electronics,Laptop,2,65000,5,123500.0,App
+ORD00594,2026-06-13,Hyderabad,Electronics,Phone,1,28000,15,23800.0,App
+ORD00595,2026-10-16,Pune,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00596,2026-08-01,Bengaluru,Electronics,Phone,1,28000,0,28000.0,App
+ORD00597,2026-05-19,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00598,2026-05-02,Pune,Electronics,Phone,1,28000,0,28000.0,App
+ORD00599,2026-09-10,Pune,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00600,2026-03-04,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD00601,2026-11-08,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00602,2026-11-26,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD00603,2026-09-13,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00604,2026-09-06,Mumbai,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00605,2026-04-08,Pune,Electronics,Phone,1,28000,0,28000.0,App
+ORD00606,2026-03-25,Chennai,Home,Mixer,2,5200,0,10400.0,Online
+ORD00607,2026-05-22,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00608,2026-03-16,Bengaluru,Home,Mixer,1,5200,0,5200.0,Store
+ORD00609,2026-01-20,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00610,2026-08-19,Hyderabad,Electronics,Phone,1,28000,0,28000.0,App
+ORD00611,2026-03-28,Pune,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00612,2026-07-13,Hyderabad,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00613,2026-08-31,Hyderabad,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00614,2026-01-05,Pune,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00615,2026-05-27,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD00616,2026-02-25,Chennai,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD00617,2026-05-30,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00618,2026-06-24,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD00619,2026-07-05,Mumbai,Home,Mixer,1,5200,15,4420.0,Store
+ORD00620,2026-09-05,Bengaluru,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00621,2026-09-12,Hyderabad,Home,Mixer,1,5200,0,5200.0,Store
+ORD00622,2026-05-24,Pune,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00623,2026-08-18,Chennai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00624,2026-09-17,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00625,2026-07-14,Hyderabad,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00626,2026-01-02,Pune,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00627,2026-02-03,Pune,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00628,2026-08-31,Chennai,Home,Mixer,3,5200,10,14040.0,Store
+ORD00629,2026-07-23,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00630,2026-03-19,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD00631,2026-03-24,Pune,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00632,2026-04-10,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00633,2026-01-19,Chennai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00634,2026-07-10,Hyderabad,Home,Mixer,3,5200,0,15600.0,Store
+ORD00635,2026-02-21,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00636,2026-06-28,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00637,2026-07-10,Mumbai,Fashion,Shoes,2,3500,15,5950.0,Online
+ORD00638,2026-10-04,Pune,Electronics,Laptop,3,65000,5,185250.0,Store
+ORD00639,2026-08-28,Pune,Home,Mixer,1,5200,10,4680.0,Store
+ORD00640,2026-11-04,Mumbai,Home,Mixer,2,5200,0,10400.0,Store
+ORD00641,2026-10-03,Chennai,Electronics,Laptop,1,65000,15,55250.0,App
+ORD00642,2026-05-29,Mumbai,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00643,2026-07-21,Pune,Fashion,Shoes,3,3500,10,9450.0,App
+ORD00644,2026-07-02,Hyderabad,Home,Mixer,1,5200,0,5200.0,App
+ORD00645,2026-10-01,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD00646,2026-08-05,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00647,2026-06-09,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00648,2026-09-05,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00649,2026-10-18,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00650,2026-11-06,Hyderabad,Electronics,Phone,3,28000,5,79800.0,Store
+ORD00651,2026-08-06,Mumbai,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00652,2026-08-29,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00653,2026-08-29,Pune,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00654,2026-08-03,Mumbai,Electronics,Laptop,3,65000,10,175500.0,Online
+ORD00655,2026-01-31,Mumbai,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD00656,2026-10-07,Chennai,Electronics,Phone,1,28000,15,23800.0,Online
+ORD00657,2026-10-10,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00658,2026-05-05,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00659,2026-03-02,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00660,2026-09-12,Chennai,Home,Mixer,2,5200,10,9360.0,Online
+ORD00661,2026-02-09,Mumbai,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00662,2026-02-16,Mumbai,Electronics,Phone,2,28000,15,47600.0,App
+ORD00663,2026-08-10,Pune,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00664,2026-05-09,Mumbai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00665,2026-05-28,Chennai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00666,2026-10-19,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00667,2026-11-22,Mumbai,Home,Mixer,1,5200,0,5200.0,App
+ORD00668,2026-10-01,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00669,2026-06-30,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00670,2026-06-06,Bengaluru,Fashion,Shoes,2,3500,0,7000.0,App
+ORD00671,2026-06-16,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00672,2026-02-12,Mumbai,Electronics,Laptop,2,65000,15,110500.0,Online
+ORD00673,2026-08-21,Chennai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00674,2026-09-22,Chennai,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD00675,2026-11-15,Hyderabad,Fashion,Shoes,3,3500,15,8925.0,Online
+ORD00676,2026-11-19,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00677,2026-04-02,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00678,2026-06-01,Pune,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD00679,2026-08-31,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD00680,2026-09-29,Mumbai,Grocery,Rice 10kg,2,850,15,1445.0,App
+ORD00681,2026-02-17,Bengaluru,Home,Mixer,2,5200,0,10400.0,Store
+ORD00682,2026-08-13,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00683,2026-11-18,Hyderabad,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD00684,2026-01-01,Hyderabad,Home,Mixer,1,5200,10,4680.0,Online
+ORD00685,2026-06-28,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00686,2026-09-24,Pune,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00687,2026-01-31,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00688,2026-04-12,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00689,2026-04-20,Bengaluru,Electronics,Laptop,2,65000,10,117000.0,Store
+ORD00690,2026-04-02,Mumbai,Home,Mixer,2,5200,10,9360.0,Online
+ORD00691,2026-07-07,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00692,2026-03-07,Bengaluru,Home,Mixer,2,5200,0,10400.0,Store
+ORD00693,2026-06-28,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00694,2026-08-22,Mumbai,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00695,2026-03-20,Mumbai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00696,2026-10-09,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00697,2026-02-11,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00698,2026-01-31,Pune,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00699,2026-04-05,Pune,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00700,2026-02-12,Chennai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00701,2026-06-05,Chennai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00702,2026-02-21,Hyderabad,Home,Mixer,2,5200,5,9880.0,Store
+ORD00703,2026-06-25,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD00704,2026-04-25,Pune,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00705,2026-06-13,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00706,2026-06-01,Pune,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00707,2026-11-01,Hyderabad,Electronics,Laptop,2,65000,10,117000.0,Store
+ORD00708,2026-07-26,Pune,Electronics,Phone,2,28000,5,53200.0,Online
+ORD00709,2026-02-02,Pune,Home,Mixer,2,5200,5,9880.0,Store
+ORD00710,2026-05-30,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00711,2026-01-09,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00712,2026-07-13,Hyderabad,Home,Mixer,1,5200,15,4420.0,Online
+ORD00713,2026-06-02,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00714,2026-01-11,Chennai,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD00715,2026-10-02,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD00716,2026-10-12,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00717,2026-09-15,Chennai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00718,2026-10-24,Hyderabad,Grocery,Rice 10kg,2,850,15,1445.0,App
+ORD00719,2026-11-03,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00720,2026-07-12,Bengaluru,Electronics,Phone,1,28000,15,23800.0,App
+ORD00721,2026-03-15,Hyderabad,Fashion,Shoes,2,3500,10,6300.0,App
+ORD00722,2026-08-09,Pune,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00723,2026-02-11,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00724,2026-02-09,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00725,2026-02-23,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00726,2026-03-06,Hyderabad,Home,Mixer,1,5200,15,4420.0,Online
+ORD00727,2026-07-16,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00728,2026-11-02,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00729,2026-04-12,Mumbai,Electronics,Phone,1,28000,10,25200.0,App
+ORD00730,2026-05-31,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00731,2026-01-22,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00732,2026-05-15,Chennai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00733,2026-08-30,Mumbai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00734,2026-11-05,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00735,2026-04-19,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00736,2026-06-21,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD00737,2026-02-01,Hyderabad,Home,Mixer,1,5200,10,4680.0,App
+ORD00738,2026-04-13,Chennai,Home,Mixer,1,5200,10,4680.0,Online
+ORD00739,2026-07-13,Pune,Electronics,Laptop,2,65000,10,117000.0,Online
+ORD00740,2026-08-20,Hyderabad,Electronics,Phone,1,28000,15,23800.0,Online
+ORD00741,2026-07-23,Bengaluru,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD00742,2026-10-30,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD00743,2026-11-11,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00744,2026-06-28,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00745,2026-11-07,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD00746,2026-11-04,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00747,2026-02-01,Mumbai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00748,2026-10-31,Mumbai,Home,Mixer,1,5200,0,5200.0,Online
+ORD00749,2026-11-21,Mumbai,Home,Mixer,1,5200,0,5200.0,Store
+ORD00750,2026-02-01,Chennai,Fashion,Shoes,3,3500,10,9450.0,Store
+ORD00751,2026-02-19,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00752,2026-09-19,Chennai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00753,2026-10-23,Chennai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00754,2026-06-04,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00755,2026-11-10,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD00756,2026-06-28,Bengaluru,Home,Mixer,2,5200,15,8840.0,Store
+ORD00757,2026-01-29,Hyderabad,Home,Mixer,1,5200,0,5200.0,App
+ORD00758,2026-03-22,Mumbai,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD00759,2026-08-26,Mumbai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00760,2026-08-14,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00761,2026-04-22,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00762,2026-10-15,Chennai,Fashion,Shoes,3,3500,5,9975.0,Online
+ORD00763,2026-10-25,Hyderabad,Grocery,Rice 10kg,2,850,10,1530.0,App
+ORD00764,2026-04-25,Mumbai,Electronics,Phone,2,28000,15,47600.0,Online
+ORD00765,2026-02-01,Pune,Electronics,Phone,2,28000,10,50400.0,Store
+ORD00766,2026-08-18,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00767,2026-03-01,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD00768,2026-03-06,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00769,2026-06-28,Chennai,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00770,2026-01-01,Mumbai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00771,2026-08-30,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00772,2026-07-19,Chennai,Grocery,Rice 10kg,3,850,5,2422.5,Online
+ORD00773,2026-04-24,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00774,2026-08-04,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00775,2026-09-30,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00776,2026-11-14,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD00777,2026-04-30,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00778,2026-09-15,Bengaluru,Electronics,Phone,3,28000,0,84000.0,App
+ORD00779,2026-01-27,Hyderabad,Home,Mixer,2,5200,0,10400.0,Online
+ORD00780,2026-01-22,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00781,2026-04-15,Mumbai,Electronics,Laptop,3,65000,0,195000.0,App
+ORD00782,2026-02-19,Hyderabad,Electronics,Phone,1,28000,5,26600.0,Online
+ORD00783,2026-02-20,Pune,Home,Mixer,2,5200,5,9880.0,Online
+ORD00784,2026-10-23,Hyderabad,Electronics,Phone,1,28000,5,26600.0,App
+ORD00785,2026-07-12,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00786,2026-04-25,Pune,Home,Mixer,3,5200,0,15600.0,Store
+ORD00787,2026-10-11,Chennai,Electronics,Phone,3,28000,15,71400.0,Store
+ORD00788,2026-09-28,Pune,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00789,2026-02-02,Bengaluru,Electronics,Phone,2,28000,15,47600.0,Online
+ORD00790,2026-03-06,Mumbai,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00791,2026-02-28,Bengaluru,Home,Mixer,3,5200,0,15600.0,Store
+ORD00792,2026-01-13,Bengaluru,Electronics,Phone,1,28000,15,23800.0,App
+ORD00793,2026-08-20,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00794,2026-09-08,Pune,Electronics,Phone,2,28000,0,56000.0,App
+ORD00795,2026-06-12,Pune,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00796,2026-08-13,Chennai,Home,Mixer,3,5200,5,14820.0,Store
+ORD00797,2026-04-09,Chennai,Fashion,Shoes,2,3500,5,6650.0,App
+ORD00798,2026-02-02,Mumbai,Grocery,Rice 10kg,3,850,15,2167.5,App
+ORD00799,2026-10-12,Chennai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00800,2026-08-02,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00801,2026-09-16,Hyderabad,Home,Mixer,1,5200,0,5200.0,App
+ORD00802,2026-07-28,Hyderabad,Grocery,Rice 10kg,2,850,10,1530.0,Online
+ORD00803,2026-09-18,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00804,2026-02-09,Mumbai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00805,2026-05-22,Mumbai,Electronics,Phone,2,28000,15,47600.0,App
+ORD00806,2026-11-20,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00807,2026-02-19,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD00808,2026-03-23,Chennai,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00809,2026-04-16,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00810,2026-02-17,Bengaluru,Electronics,Laptop,2,65000,10,117000.0,App
+ORD00811,2026-06-29,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00812,2026-09-28,Mumbai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00813,2026-04-12,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00814,2026-10-12,Hyderabad,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00815,2026-01-21,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00816,2026-04-08,Pune,Electronics,Laptop,2,65000,0,130000.0,Store
+ORD00817,2026-07-06,Bengaluru,Electronics,Phone,2,28000,0,56000.0,App
+ORD00818,2026-05-05,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00819,2026-07-14,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00820,2026-03-27,Hyderabad,Home,Mixer,2,5200,0,10400.0,Online
+ORD00821,2026-03-02,Chennai,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00822,2026-10-11,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00823,2026-05-01,Pune,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00824,2026-05-31,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD00825,2026-04-02,Hyderabad,Home,Mixer,3,5200,15,13260.0,App
+ORD00826,2026-05-23,Bengaluru,Electronics,Phone,2,28000,0,56000.0,App
+ORD00827,2026-04-02,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00828,2026-11-16,Mumbai,Grocery,Rice 10kg,2,850,10,1530.0,Online
+ORD00829,2026-09-17,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD00830,2026-10-27,Mumbai,Electronics,Laptop,3,65000,5,185250.0,Store
+ORD00831,2026-04-17,Pune,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00832,2026-04-05,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00833,2026-06-23,Pune,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00834,2026-01-09,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00835,2026-11-06,Chennai,Home,Mixer,2,5200,15,8840.0,App
+ORD00836,2026-05-18,Hyderabad,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00837,2026-09-04,Mumbai,Home,Mixer,2,5200,10,9360.0,App
+ORD00838,2026-06-02,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00839,2026-03-29,Chennai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00840,2026-01-04,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD00841,2026-03-25,Pune,Home,Mixer,2,5200,5,9880.0,Store
+ORD00842,2026-11-11,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00843,2026-11-03,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00844,2026-06-24,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00845,2026-09-07,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00846,2026-04-17,Chennai,Electronics,Phone,1,28000,10,25200.0,App
+ORD00847,2026-08-27,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD00848,2026-10-07,Chennai,Grocery,Rice 10kg,2,850,5,1615.0,Store
+ORD00849,2026-09-12,Mumbai,Home,Mixer,1,5200,5,4940.0,App
+ORD00850,2026-07-15,Pune,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD00851,2026-10-23,Pune,Home,Mixer,1,5200,15,4420.0,App
+ORD00852,2026-03-19,Chennai,Electronics,Phone,2,28000,0,56000.0,Online
+ORD00853,2026-09-27,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD00854,2026-02-23,Bengaluru,Home,Mixer,2,5200,0,10400.0,Store
+ORD00855,2026-01-28,Pune,Electronics,Laptop,1,65000,10,58500.0,App
+ORD00856,2026-10-30,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00857,2026-07-10,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD00858,2026-04-25,Pune,Home,Mixer,1,5200,10,4680.0,Store
+ORD00859,2026-10-28,Bengaluru,Electronics,Phone,1,28000,15,23800.0,Online
+ORD00860,2026-06-19,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00861,2026-05-15,Chennai,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD00862,2026-08-22,Chennai,Home,Mixer,1,5200,0,5200.0,Online
+ORD00863,2026-01-18,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00864,2026-05-15,Pune,Electronics,Phone,2,28000,15,47600.0,Store
+ORD00865,2026-08-25,Mumbai,Electronics,Phone,1,28000,15,23800.0,Online
+ORD00866,2026-10-03,Mumbai,Home,Mixer,1,5200,10,4680.0,Online
+ORD00867,2026-02-23,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD00868,2026-11-16,Hyderabad,Electronics,Phone,1,28000,5,26600.0,Store
+ORD00869,2026-08-20,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD00870,2026-03-05,Pune,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00871,2026-09-26,Bengaluru,Electronics,Laptop,2,65000,10,117000.0,Store
+ORD00872,2026-09-04,Pune,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00873,2026-05-10,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD00874,2026-09-24,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00875,2026-10-10,Pune,Fashion,Shoes,2,3500,10,6300.0,App
+ORD00876,2026-06-02,Pune,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD00877,2026-03-21,Pune,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00878,2026-01-13,Chennai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00879,2026-09-11,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00880,2026-08-19,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD00881,2026-01-09,Bengaluru,Grocery,Rice 10kg,2,850,15,1445.0,App
+ORD00882,2026-04-05,Chennai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00883,2026-09-11,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00884,2026-07-30,Chennai,Home,Mixer,1,5200,15,4420.0,Online
+ORD00885,2026-10-10,Hyderabad,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00886,2026-05-08,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00887,2026-06-30,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00888,2026-03-12,Mumbai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00889,2026-08-08,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00890,2026-07-28,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00891,2026-06-10,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00892,2026-09-24,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00893,2026-10-03,Hyderabad,Home,Mixer,3,5200,0,15600.0,Online
+ORD00894,2026-01-10,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00895,2026-11-25,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,App
+ORD00896,2026-07-13,Chennai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD00897,2026-08-20,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD00898,2026-10-29,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00899,2026-04-03,Hyderabad,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00900,2026-09-11,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD00901,2026-09-23,Mumbai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD00902,2026-10-25,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00903,2026-10-25,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00904,2026-01-14,Pune,Home,Mixer,1,5200,10,4680.0,Online
+ORD00905,2026-07-11,Chennai,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD00906,2026-04-11,Bengaluru,Electronics,Phone,3,28000,10,75600.0,Online
+ORD00907,2026-03-21,Pune,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD00908,2026-06-05,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00909,2026-05-29,Chennai,Electronics,Laptop,2,65000,5,123500.0,App
+ORD00910,2026-08-08,Hyderabad,Electronics,Phone,3,28000,0,84000.0,App
+ORD00911,2026-05-19,Pune,Home,Mixer,2,5200,10,9360.0,Online
+ORD00912,2026-08-23,Mumbai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00913,2026-11-15,Hyderabad,Home,Mixer,1,5200,10,4680.0,Store
+ORD00914,2026-09-06,Hyderabad,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD00915,2026-05-01,Pune,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00916,2026-05-05,Chennai,Home,Mixer,1,5200,5,4940.0,Store
+ORD00917,2026-05-05,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00918,2026-02-17,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD00919,2026-04-04,Chennai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00920,2026-03-23,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD00921,2026-09-09,Mumbai,Electronics,Phone,1,28000,10,25200.0,App
+ORD00922,2026-06-08,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD00923,2026-02-24,Mumbai,Electronics,Phone,1,28000,15,23800.0,Online
+ORD00924,2026-08-22,Pune,Electronics,Laptop,3,65000,5,185250.0,App
+ORD00925,2026-05-17,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Online
+ORD00926,2026-08-15,Hyderabad,Home,Mixer,3,5200,15,13260.0,Online
+ORD00927,2026-10-19,Pune,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD00928,2026-05-03,Chennai,Fashion,Shoes,2,3500,15,5950.0,Store
+ORD00929,2026-08-28,Hyderabad,Home,Mixer,1,5200,0,5200.0,Store
+ORD00930,2026-10-06,Mumbai,Fashion,Shoes,3,3500,0,10500.0,App
+ORD00931,2026-10-23,Pune,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00932,2026-08-19,Pune,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00933,2026-04-30,Bengaluru,Home,Mixer,1,5200,0,5200.0,App
+ORD00934,2026-03-27,Chennai,Grocery,Rice 10kg,3,850,15,2167.5,App
+ORD00935,2026-09-19,Pune,Grocery,Rice 10kg,3,850,10,2295.0,Store
+ORD00936,2026-01-14,Chennai,Home,Mixer,1,5200,0,5200.0,App
+ORD00937,2026-02-12,Hyderabad,Electronics,Phone,1,28000,10,25200.0,App
+ORD00938,2026-11-12,Mumbai,Electronics,Laptop,2,65000,5,123500.0,Online
+ORD00939,2026-04-02,Mumbai,Home,Mixer,1,5200,10,4680.0,Online
+ORD00940,2026-07-19,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD00941,2026-09-18,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00942,2026-09-10,Chennai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD00943,2026-04-19,Pune,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00944,2026-10-05,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00945,2026-11-04,Chennai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00946,2026-11-15,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00947,2026-02-26,Pune,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00948,2026-05-13,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Store
+ORD00949,2026-01-06,Hyderabad,Home,Mixer,2,5200,5,9880.0,App
+ORD00950,2026-07-12,Chennai,Electronics,Phone,2,28000,10,50400.0,Online
+ORD00951,2026-08-23,Hyderabad,Electronics,Laptop,2,65000,5,123500.0,App
+ORD00952,2026-10-22,Pune,Electronics,Laptop,2,65000,15,110500.0,App
+ORD00953,2026-01-04,Bengaluru,Home,Mixer,1,5200,10,4680.0,App
+ORD00954,2026-10-28,Chennai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD00955,2026-06-27,Mumbai,Home,Mixer,2,5200,5,9880.0,Store
+ORD00956,2026-10-13,Bengaluru,Grocery,Rice 10kg,3,850,15,2167.5,Online
+ORD00957,2026-04-21,Chennai,Home,Mixer,2,5200,5,9880.0,App
+ORD00958,2026-06-14,Hyderabad,Electronics,Laptop,3,65000,0,195000.0,App
+ORD00959,2026-08-25,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,App
+ORD00960,2026-07-03,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD00961,2026-11-11,Hyderabad,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00962,2026-08-13,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00963,2026-03-21,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD00964,2026-05-22,Chennai,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD00965,2026-11-01,Mumbai,Electronics,Phone,1,28000,10,25200.0,App
+ORD00966,2026-06-13,Chennai,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00967,2026-03-07,Pune,Electronics,Phone,3,28000,0,84000.0,App
+ORD00968,2026-09-09,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD00969,2026-07-14,Mumbai,Electronics,Laptop,2,65000,5,123500.0,Online
+ORD00970,2026-06-07,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD00971,2026-08-31,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD00972,2026-11-13,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD00973,2026-11-19,Chennai,Electronics,Phone,2,28000,15,47600.0,Online
+ORD00974,2026-03-04,Pune,Fashion,Shoes,1,3500,0,3500.0,App
+ORD00975,2026-11-02,Pune,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00976,2026-05-28,Hyderabad,Home,Mixer,2,5200,15,8840.0,Store
+ORD00977,2026-03-03,Pune,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD00978,2026-11-01,Pune,Electronics,Phone,1,28000,0,28000.0,Online
+ORD00979,2026-03-13,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,App
+ORD00980,2026-02-08,Hyderabad,Home,Mixer,1,5200,5,4940.0,App
+ORD00981,2026-08-14,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD00982,2026-07-02,Pune,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00983,2026-10-27,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD00984,2026-09-04,Bengaluru,Electronics,Laptop,2,65000,10,117000.0,Online
+ORD00985,2026-05-29,Hyderabad,Home,Mixer,3,5200,0,15600.0,App
+ORD00986,2026-04-24,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD00987,2026-04-06,Chennai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD00988,2026-10-21,Bengaluru,Electronics,Phone,1,28000,15,23800.0,Online
+ORD00989,2026-01-15,Chennai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD00990,2026-06-08,Mumbai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00991,2026-10-11,Bengaluru,Fashion,Shoes,3,3500,10,9450.0,Store
+ORD00992,2026-05-11,Pune,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD00993,2026-05-23,Mumbai,Electronics,Phone,1,28000,15,23800.0,App
+ORD00994,2026-08-05,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD00995,2026-05-05,Pune,Electronics,Laptop,1,65000,0,65000.0,App
+ORD00996,2026-06-13,Bengaluru,Home,Mixer,1,5200,10,4680.0,Store
+ORD00997,2026-06-30,Hyderabad,Home,Mixer,2,5200,5,9880.0,Store
+ORD00998,2026-03-07,Pune,Electronics,Phone,1,28000,0,28000.0,Store
+ORD00999,2026-05-30,Pune,Electronics,Laptop,2,65000,5,123500.0,Store
+ORD01000,2026-11-03,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01001,2026-01-06,Mumbai,Home,Mixer,1,5200,15,4420.0,Store
+ORD01002,2026-07-07,Bengaluru,Grocery,Rice 10kg,3,850,5,2422.5,Online
+ORD01003,2026-09-14,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01004,2026-01-02,Mumbai,Home,Mixer,1,5200,0,5200.0,Store
+ORD01005,2026-08-29,Chennai,Home,Mixer,1,5200,10,4680.0,Online
+ORD01006,2026-11-12,Bengaluru,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01007,2026-05-15,Chennai,Grocery,Rice 10kg,3,850,10,2295.0,App
+ORD01008,2026-02-06,Bengaluru,Home,Mixer,3,5200,0,15600.0,Store
+ORD01009,2026-04-26,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01010,2026-02-04,Bengaluru,Electronics,Laptop,3,65000,5,185250.0,App
+ORD01011,2026-09-07,Chennai,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD01012,2026-09-25,Chennai,Electronics,Phone,1,28000,5,26600.0,App
+ORD01013,2026-06-03,Chennai,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD01014,2026-11-09,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01015,2026-08-25,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD01016,2026-07-04,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01017,2026-11-05,Bengaluru,Grocery,Rice 10kg,2,850,5,1615.0,Store
+ORD01018,2026-02-01,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01019,2026-01-19,Chennai,Home,Mixer,2,5200,15,8840.0,App
+ORD01020,2026-01-27,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01021,2026-02-16,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01022,2026-03-29,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01023,2026-03-06,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD01024,2026-03-21,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD01025,2026-02-13,Hyderabad,Electronics,Phone,3,28000,0,84000.0,App
+ORD01026,2026-01-04,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD01027,2026-04-27,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01028,2026-11-14,Mumbai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01029,2026-01-29,Mumbai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD01030,2026-07-24,Mumbai,Home,Mixer,1,5200,5,4940.0,Online
+ORD01031,2026-07-08,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Store
+ORD01032,2026-09-04,Mumbai,Home,Mixer,2,5200,10,9360.0,Online
+ORD01033,2026-04-21,Pune,Home,Mixer,1,5200,5,4940.0,Store
+ORD01034,2026-02-13,Chennai,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD01035,2026-01-15,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01036,2026-01-21,Bengaluru,Home,Mixer,1,5200,5,4940.0,Online
+ORD01037,2026-03-10,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01038,2026-07-14,Hyderabad,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01039,2026-06-22,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD01040,2026-11-10,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD01041,2026-01-31,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD01042,2026-06-11,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD01043,2026-07-01,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,App
+ORD01044,2026-07-26,Chennai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01045,2026-05-04,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01046,2026-04-17,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,App
+ORD01047,2026-06-11,Pune,Fashion,Shoes,2,3500,15,5950.0,Store
+ORD01048,2026-09-27,Pune,Electronics,Laptop,2,65000,0,130000.0,App
+ORD01049,2026-03-31,Hyderabad,Electronics,Phone,2,28000,5,53200.0,Store
+ORD01050,2026-08-08,Bengaluru,Electronics,Laptop,2,65000,10,117000.0,Online
+ORD01051,2026-05-31,Pune,Fashion,Shoes,2,3500,10,6300.0,App
+ORD01052,2026-03-06,Chennai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01053,2026-08-14,Mumbai,Home,Mixer,3,5200,5,14820.0,Online
+ORD01054,2026-10-06,Mumbai,Fashion,Shoes,3,3500,5,9975.0,Online
+ORD01055,2026-09-05,Pune,Electronics,Phone,2,28000,5,53200.0,Store
+ORD01056,2026-10-23,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01057,2026-02-04,Chennai,Electronics,Phone,3,28000,0,84000.0,Online
+ORD01058,2026-01-11,Chennai,Electronics,Phone,1,28000,5,26600.0,App
+ORD01059,2026-10-21,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01060,2026-07-14,Hyderabad,Home,Mixer,1,5200,5,4940.0,Store
+ORD01061,2026-03-13,Pune,Electronics,Phone,1,28000,5,26600.0,App
+ORD01062,2026-10-21,Pune,Grocery,Rice 10kg,2,850,5,1615.0,App
+ORD01063,2026-07-28,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01064,2026-05-05,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD01065,2026-07-02,Pune,Fashion,Shoes,3,3500,0,10500.0,Online
+ORD01066,2026-01-26,Mumbai,Home,Mixer,1,5200,5,4940.0,Store
+ORD01067,2026-09-17,Mumbai,Electronics,Phone,1,28000,5,26600.0,Online
+ORD01068,2026-08-22,Chennai,Electronics,Phone,2,28000,5,53200.0,Online
+ORD01069,2026-06-01,Chennai,Home,Mixer,1,5200,0,5200.0,App
+ORD01070,2026-06-25,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01071,2026-09-27,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD01072,2026-11-10,Pune,Home,Mixer,2,5200,0,10400.0,App
+ORD01073,2026-04-17,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01074,2026-11-16,Chennai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD01075,2026-05-18,Pune,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01076,2026-11-19,Chennai,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD01077,2026-11-04,Chennai,Electronics,Phone,1,28000,5,26600.0,App
+ORD01078,2026-02-10,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01079,2026-08-28,Chennai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01080,2026-05-02,Hyderabad,Fashion,Shoes,2,3500,15,5950.0,Online
+ORD01081,2026-01-18,Chennai,Fashion,Shoes,3,3500,10,9450.0,App
+ORD01082,2026-03-05,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD01083,2026-05-21,Chennai,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD01084,2026-03-01,Mumbai,Home,Mixer,2,5200,10,9360.0,App
+ORD01085,2026-07-27,Hyderabad,Electronics,Phone,1,28000,15,23800.0,Online
+ORD01086,2026-01-17,Hyderabad,Grocery,Rice 10kg,2,850,10,1530.0,Online
+ORD01087,2026-09-01,Hyderabad,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD01088,2026-01-04,Mumbai,Electronics,Laptop,3,65000,0,195000.0,Online
+ORD01089,2026-05-06,Pune,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01090,2026-09-24,Hyderabad,Home,Mixer,2,5200,5,9880.0,App
+ORD01091,2026-06-19,Hyderabad,Grocery,Rice 10kg,2,850,15,1445.0,Store
+ORD01092,2026-08-14,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01093,2026-09-05,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01094,2026-08-15,Hyderabad,Electronics,Laptop,3,65000,10,175500.0,Online
+ORD01095,2026-02-27,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,Online
+ORD01096,2026-01-22,Chennai,Electronics,Phone,2,28000,0,56000.0,Store
+ORD01097,2026-08-04,Mumbai,Grocery,Rice 10kg,3,850,15,2167.5,Store
+ORD01098,2026-02-04,Bengaluru,Grocery,Rice 10kg,2,850,5,1615.0,Online
+ORD01099,2026-04-08,Bengaluru,Electronics,Phone,1,28000,5,26600.0,App
+ORD01100,2026-07-11,Pune,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01101,2026-01-11,Mumbai,Home,Mixer,1,5200,15,4420.0,Store
+ORD01102,2026-08-16,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01103,2026-11-11,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01104,2026-06-14,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,App
+ORD01105,2026-09-10,Hyderabad,Home,Mixer,2,5200,5,9880.0,Store
+ORD01106,2026-02-04,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Store
+ORD01107,2026-08-30,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01108,2026-05-03,Chennai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD01109,2026-11-26,Mumbai,Home,Mixer,1,5200,10,4680.0,Store
+ORD01110,2026-05-13,Pune,Home,Mixer,1,5200,5,4940.0,App
+ORD01111,2026-01-31,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD01112,2026-05-20,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD01113,2026-07-08,Mumbai,Home,Mixer,1,5200,10,4680.0,App
+ORD01114,2026-09-14,Mumbai,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01115,2026-10-05,Chennai,Home,Mixer,1,5200,0,5200.0,Online
+ORD01116,2026-10-16,Chennai,Fashion,Shoes,3,3500,10,9450.0,Store
+ORD01117,2026-05-01,Chennai,Fashion,Shoes,2,3500,15,5950.0,Online
+ORD01118,2026-07-10,Pune,Home,Mixer,1,5200,10,4680.0,Online
+ORD01119,2026-09-03,Mumbai,Home,Mixer,1,5200,5,4940.0,Online
+ORD01120,2026-06-23,Pune,Electronics,Phone,1,28000,15,23800.0,Store
+ORD01121,2026-09-16,Hyderabad,Home,Mixer,1,5200,15,4420.0,Online
+ORD01122,2026-09-11,Bengaluru,Electronics,Phone,1,28000,15,23800.0,Store
+ORD01123,2026-11-26,Chennai,Grocery,Rice 10kg,2,850,15,1445.0,App
+ORD01124,2026-02-27,Bengaluru,Electronics,Phone,1,28000,10,25200.0,App
+ORD01125,2026-07-31,Hyderabad,Home,Mixer,1,5200,5,4940.0,App
+ORD01126,2026-09-16,Chennai,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD01127,2026-06-15,Mumbai,Home,Mixer,1,5200,0,5200.0,Store
+ORD01128,2026-01-10,Chennai,Home,Mixer,1,5200,15,4420.0,App
+ORD01129,2026-06-25,Hyderabad,Electronics,Phone,1,28000,15,23800.0,App
+ORD01130,2026-11-09,Bengaluru,Home,Mixer,3,5200,5,14820.0,Online
+ORD01131,2026-06-17,Bengaluru,Home,Mixer,2,5200,15,8840.0,App
+ORD01132,2026-10-30,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,App
+ORD01133,2026-07-04,Pune,Home,Mixer,1,5200,5,4940.0,Store
+ORD01134,2026-10-01,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01135,2026-07-18,Hyderabad,Home,Mixer,1,5200,0,5200.0,App
+ORD01136,2026-05-24,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01137,2026-05-10,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Store
+ORD01138,2026-10-01,Pune,Electronics,Laptop,2,65000,10,117000.0,Store
+ORD01139,2026-04-16,Hyderabad,Electronics,Laptop,1,65000,15,55250.0,App
+ORD01140,2026-09-25,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01141,2026-05-30,Mumbai,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD01142,2026-09-19,Pune,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01143,2026-09-15,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01144,2026-02-07,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01145,2026-10-08,Mumbai,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD01146,2026-06-29,Chennai,Electronics,Phone,1,28000,15,23800.0,Online
+ORD01147,2026-08-28,Chennai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01148,2026-05-06,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,App
+ORD01149,2026-02-03,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01150,2026-11-22,Bengaluru,Home,Mixer,2,5200,0,10400.0,Store
+ORD01151,2026-07-09,Chennai,Home,Mixer,1,5200,5,4940.0,Online
+ORD01152,2026-09-28,Chennai,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD01153,2026-08-29,Mumbai,Home,Mixer,1,5200,5,4940.0,Online
+ORD01154,2026-10-21,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01155,2026-03-02,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD01156,2026-10-27,Hyderabad,Electronics,Phone,1,28000,15,23800.0,App
+ORD01157,2026-02-04,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD01158,2026-02-28,Chennai,Home,Mixer,3,5200,0,15600.0,Store
+ORD01159,2026-08-20,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01160,2026-04-13,Chennai,Home,Mixer,2,5200,10,9360.0,Online
+ORD01161,2026-03-07,Hyderabad,Home,Mixer,2,5200,15,8840.0,Store
+ORD01162,2026-01-07,Bengaluru,Home,Mixer,2,5200,0,10400.0,App
+ORD01163,2026-05-18,Mumbai,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD01164,2026-10-09,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD01165,2026-08-25,Pune,Electronics,Phone,1,28000,5,26600.0,Store
+ORD01166,2026-03-02,Chennai,Grocery,Rice 10kg,2,850,5,1615.0,Store
+ORD01167,2026-09-23,Hyderabad,Home,Mixer,2,5200,15,8840.0,Store
+ORD01168,2026-08-22,Pune,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD01169,2026-06-30,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01170,2026-02-05,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD01171,2026-10-20,Chennai,Electronics,Phone,2,28000,5,53200.0,App
+ORD01172,2026-10-22,Mumbai,Home,Mixer,1,5200,10,4680.0,Store
+ORD01173,2026-11-22,Chennai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD01174,2026-03-10,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01175,2026-11-05,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Store
+ORD01176,2026-07-28,Mumbai,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01177,2026-06-23,Mumbai,Home,Mixer,2,5200,15,8840.0,Store
+ORD01178,2026-06-03,Bengaluru,Electronics,Laptop,2,65000,0,130000.0,App
+ORD01179,2026-01-03,Hyderabad,Home,Mixer,1,5200,5,4940.0,Store
+ORD01180,2026-04-20,Mumbai,Home,Mixer,1,5200,15,4420.0,Store
+ORD01181,2026-10-12,Mumbai,Home,Mixer,3,5200,15,13260.0,Store
+ORD01182,2026-08-23,Chennai,Home,Mixer,1,5200,10,4680.0,Online
+ORD01183,2026-07-06,Hyderabad,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01184,2026-06-12,Chennai,Fashion,Shoes,2,3500,15,5950.0,Store
+ORD01185,2026-06-05,Hyderabad,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD01186,2026-04-05,Chennai,Electronics,Laptop,1,65000,5,61750.0,App
+ORD01187,2026-03-03,Chennai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01188,2026-02-06,Hyderabad,Electronics,Phone,1,28000,15,23800.0,App
+ORD01189,2026-02-06,Pune,Electronics,Phone,1,28000,15,23800.0,Online
+ORD01190,2026-10-02,Mumbai,Home,Mixer,1,5200,15,4420.0,App
+ORD01191,2026-09-23,Chennai,Home,Mixer,2,5200,0,10400.0,Online
+ORD01192,2026-01-05,Hyderabad,Home,Mixer,3,5200,0,15600.0,Store
+ORD01193,2026-02-25,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01194,2026-01-16,Bengaluru,Home,Mixer,2,5200,0,10400.0,Store
+ORD01195,2026-09-06,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01196,2026-02-01,Mumbai,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD01197,2026-04-12,Mumbai,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01198,2026-03-05,Pune,Electronics,Phone,2,28000,5,53200.0,Online
+ORD01199,2026-11-16,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01200,2026-04-02,Pune,Home,Mixer,1,5200,0,5200.0,App
+ORD01201,2026-03-27,Mumbai,Electronics,Laptop,2,65000,5,123500.0,App
+ORD01202,2026-01-31,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01203,2026-08-29,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Online
+ORD01204,2026-03-10,Pune,Electronics,Phone,2,28000,15,47600.0,App
+ORD01205,2026-07-25,Mumbai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01206,2026-08-05,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01207,2026-07-30,Pune,Electronics,Phone,1,28000,10,25200.0,Online
+ORD01208,2026-08-20,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01209,2026-03-20,Hyderabad,Electronics,Phone,1,28000,5,26600.0,App
+ORD01210,2026-09-19,Chennai,Electronics,Phone,2,28000,0,56000.0,Store
+ORD01211,2026-06-25,Pune,Home,Mixer,2,5200,5,9880.0,App
+ORD01212,2026-04-14,Chennai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01213,2026-06-29,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01214,2026-02-16,Chennai,Home,Mixer,3,5200,15,13260.0,Store
+ORD01215,2026-01-23,Pune,Home,Mixer,2,5200,0,10400.0,Store
+ORD01216,2026-04-18,Pune,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01217,2026-01-06,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD01218,2026-01-07,Chennai,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD01219,2026-10-24,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01220,2026-03-01,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01221,2026-03-21,Mumbai,Electronics,Phone,2,28000,0,56000.0,Store
+ORD01222,2026-04-26,Pune,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01223,2026-08-28,Hyderabad,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD01224,2026-08-18,Pune,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD01225,2026-04-02,Bengaluru,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD01226,2026-07-08,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD01227,2026-07-02,Hyderabad,Electronics,Phone,1,28000,5,26600.0,Store
+ORD01228,2026-09-13,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Online
+ORD01229,2026-06-08,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD01230,2026-04-19,Chennai,Electronics,Phone,3,28000,15,71400.0,App
+ORD01231,2026-09-24,Mumbai,Electronics,Phone,1,28000,15,23800.0,Online
+ORD01232,2026-05-30,Bengaluru,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD01233,2026-05-10,Chennai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01234,2026-09-17,Mumbai,Grocery,Rice 10kg,2,850,5,1615.0,App
+ORD01235,2026-03-01,Pune,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01236,2026-09-22,Mumbai,Fashion,Shoes,3,3500,15,8925.0,Store
+ORD01237,2026-04-08,Hyderabad,Electronics,Phone,1,28000,10,25200.0,App
+ORD01238,2026-02-11,Chennai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01239,2026-02-14,Chennai,Home,Mixer,1,5200,5,4940.0,App
+ORD01240,2026-06-21,Hyderabad,Home,Mixer,1,5200,0,5200.0,App
+ORD01241,2026-07-11,Chennai,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD01242,2026-01-27,Bengaluru,Home,Mixer,1,5200,0,5200.0,App
+ORD01243,2026-03-26,Hyderabad,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD01244,2026-02-09,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01245,2026-01-25,Bengaluru,Electronics,Phone,1,28000,10,25200.0,Store
+ORD01246,2026-03-08,Chennai,Fashion,Shoes,1,3500,15,2975.0,App
+ORD01247,2026-05-11,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01248,2026-03-14,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01249,2026-04-07,Chennai,Electronics,Phone,2,28000,5,53200.0,Store
+ORD01250,2026-03-21,Mumbai,Electronics,Laptop,1,65000,15,55250.0,Online
+ORD01251,2026-10-18,Chennai,Home,Mixer,1,5200,15,4420.0,App
+ORD01252,2026-11-22,Pune,Home,Mixer,1,5200,15,4420.0,App
+ORD01253,2026-04-12,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01254,2026-10-04,Bengaluru,Home,Mixer,1,5200,5,4940.0,Online
+ORD01255,2026-11-20,Hyderabad,Fashion,Shoes,3,3500,0,10500.0,Store
+ORD01256,2026-06-20,Chennai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01257,2026-09-26,Bengaluru,Home,Mixer,1,5200,5,4940.0,Online
+ORD01258,2026-09-01,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Store
+ORD01259,2026-03-31,Pune,Grocery,Rice 10kg,3,850,0,2550.0,Store
+ORD01260,2026-11-09,Pune,Grocery,Rice 10kg,1,850,5,807.5,Online
+ORD01261,2026-11-14,Bengaluru,Home,Mixer,2,5200,0,10400.0,Online
+ORD01262,2026-06-02,Mumbai,Electronics,Phone,2,28000,5,53200.0,Store
+ORD01263,2026-07-17,Bengaluru,Fashion,Shoes,1,3500,15,2975.0,Online
+ORD01264,2026-05-24,Hyderabad,Home,Mixer,1,5200,0,5200.0,Store
+ORD01265,2026-07-27,Bengaluru,Electronics,Laptop,2,65000,15,110500.0,Online
+ORD01266,2026-07-02,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01267,2026-09-27,Bengaluru,Electronics,Laptop,2,65000,0,130000.0,App
+ORD01268,2026-03-08,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01269,2026-11-24,Hyderabad,Home,Mixer,2,5200,0,10400.0,Store
+ORD01270,2026-05-09,Hyderabad,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01271,2026-11-10,Bengaluru,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01272,2026-01-24,Bengaluru,Electronics,Phone,1,28000,0,28000.0,Store
+ORD01273,2026-06-30,Mumbai,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01274,2026-02-14,Bengaluru,Home,Mixer,1,5200,10,4680.0,Store
+ORD01275,2026-03-09,Mumbai,Home,Mixer,3,5200,10,14040.0,App
+ORD01276,2026-07-04,Pune,Electronics,Phone,2,28000,5,53200.0,App
+ORD01277,2026-05-19,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01278,2026-05-08,Bengaluru,Home,Mixer,1,5200,5,4940.0,App
+ORD01279,2026-11-23,Bengaluru,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD01280,2026-07-15,Pune,Home,Mixer,1,5200,5,4940.0,Store
+ORD01281,2026-02-24,Pune,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01282,2026-04-01,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,Online
+ORD01283,2026-09-25,Hyderabad,Electronics,Laptop,3,65000,5,185250.0,App
+ORD01284,2026-04-01,Hyderabad,Electronics,Phone,1,28000,0,28000.0,App
+ORD01285,2026-05-18,Mumbai,Electronics,Phone,3,28000,0,84000.0,Online
+ORD01286,2026-07-12,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD01287,2026-02-26,Chennai,Electronics,Phone,1,28000,0,28000.0,App
+ORD01288,2026-08-02,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD01289,2026-08-08,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD01290,2026-05-14,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD01291,2026-06-11,Chennai,Home,Mixer,1,5200,10,4680.0,Store
+ORD01292,2026-01-20,Chennai,Electronics,Phone,1,28000,15,23800.0,App
+ORD01293,2026-05-17,Bengaluru,Fashion,Shoes,2,3500,15,5950.0,Online
+ORD01294,2026-01-03,Mumbai,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01295,2026-04-01,Bengaluru,Home,Mixer,1,5200,15,4420.0,App
+ORD01296,2026-07-20,Hyderabad,Electronics,Phone,1,28000,10,25200.0,Store
+ORD01297,2026-08-12,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01298,2026-01-16,Mumbai,Fashion,Shoes,2,3500,5,6650.0,Store
+ORD01299,2026-10-06,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01300,2026-06-15,Bengaluru,Electronics,Phone,2,28000,10,50400.0,App
+ORD01301,2026-03-29,Hyderabad,Electronics,Laptop,2,65000,5,123500.0,Store
+ORD01302,2026-02-02,Chennai,Electronics,Laptop,2,65000,15,110500.0,Online
+ORD01303,2026-05-03,Bengaluru,Home,Mixer,1,5200,0,5200.0,Online
+ORD01304,2026-05-12,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,App
+ORD01305,2026-03-25,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01306,2026-01-23,Pune,Fashion,Shoes,2,3500,0,7000.0,App
+ORD01307,2026-02-08,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD01308,2026-03-19,Bengaluru,Fashion,Shoes,2,3500,10,6300.0,App
+ORD01309,2026-08-25,Chennai,Electronics,Phone,1,28000,5,26600.0,App
+ORD01310,2026-03-26,Chennai,Electronics,Phone,1,28000,10,25200.0,Store
+ORD01311,2026-04-03,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01312,2026-02-12,Chennai,Electronics,Phone,2,28000,10,50400.0,Online
+ORD01313,2026-09-25,Chennai,Grocery,Rice 10kg,1,850,10,765.0,Online
+ORD01314,2026-05-17,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01315,2026-04-30,Hyderabad,Home,Mixer,1,5200,5,4940.0,Store
+ORD01316,2026-10-13,Pune,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01317,2026-11-26,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD01318,2026-01-23,Chennai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD01319,2026-02-20,Pune,Home,Mixer,1,5200,0,5200.0,Online
+ORD01320,2026-01-13,Mumbai,Home,Mixer,2,5200,15,8840.0,Store
+ORD01321,2026-10-10,Bengaluru,Home,Mixer,3,5200,0,15600.0,Store
+ORD01322,2026-08-24,Bengaluru,Electronics,Phone,2,28000,0,56000.0,App
+ORD01323,2026-09-03,Chennai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD01324,2026-02-26,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01325,2026-02-28,Pune,Home,Mixer,1,5200,0,5200.0,Store
+ORD01326,2026-05-24,Chennai,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD01327,2026-10-04,Chennai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD01328,2026-09-04,Pune,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01329,2026-10-05,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD01330,2026-11-09,Chennai,Electronics,Phone,1,28000,5,26600.0,Store
+ORD01331,2026-05-15,Hyderabad,Home,Mixer,2,5200,10,9360.0,App
+ORD01332,2026-10-16,Pune,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01333,2026-03-09,Chennai,Fashion,Shoes,1,3500,15,2975.0,App
+ORD01334,2026-01-13,Hyderabad,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01335,2026-07-09,Pune,Home,Mixer,1,5200,15,4420.0,Store
+ORD01336,2026-09-19,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,Online
+ORD01337,2026-02-16,Mumbai,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD01338,2026-02-24,Bengaluru,Home,Mixer,2,5200,10,9360.0,App
+ORD01339,2026-03-23,Bengaluru,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01340,2026-02-11,Bengaluru,Home,Mixer,1,5200,5,4940.0,App
+ORD01341,2026-11-14,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Store
+ORD01342,2026-07-17,Mumbai,Home,Mixer,2,5200,0,10400.0,App
+ORD01343,2026-01-28,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01344,2026-04-22,Chennai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD01345,2026-10-16,Chennai,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01346,2026-05-28,Mumbai,Home,Mixer,2,5200,5,9880.0,Online
+ORD01347,2026-01-29,Mumbai,Home,Mixer,1,5200,0,5200.0,App
+ORD01348,2026-02-10,Hyderabad,Grocery,Rice 10kg,3,850,5,2422.5,Online
+ORD01349,2026-09-21,Mumbai,Home,Mixer,1,5200,15,4420.0,Online
+ORD01350,2026-08-18,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01351,2026-06-05,Pune,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD01352,2026-03-10,Bengaluru,Electronics,Phone,2,28000,15,47600.0,Store
+ORD01353,2026-04-14,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01354,2026-01-23,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01355,2026-01-18,Hyderabad,Home,Mixer,1,5200,5,4940.0,Online
+ORD01356,2026-03-03,Bengaluru,Electronics,Laptop,2,65000,15,110500.0,Store
+ORD01357,2026-01-01,Hyderabad,Electronics,Phone,1,28000,5,26600.0,App
+ORD01358,2026-10-09,Mumbai,Electronics,Phone,1,28000,0,28000.0,App
+ORD01359,2026-08-24,Pune,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD01360,2026-05-23,Pune,Electronics,Phone,1,28000,15,23800.0,Store
+ORD01361,2026-07-22,Mumbai,Fashion,Shoes,2,3500,10,6300.0,Online
+ORD01362,2026-04-01,Chennai,Grocery,Rice 10kg,2,850,10,1530.0,App
+ORD01363,2026-01-12,Chennai,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01364,2026-09-23,Mumbai,Electronics,Phone,1,28000,10,25200.0,Online
+ORD01365,2026-10-16,Pune,Fashion,Shoes,3,3500,0,10500.0,Store
+ORD01366,2026-07-04,Chennai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01367,2026-07-28,Mumbai,Home,Mixer,1,5200,10,4680.0,Store
+ORD01368,2026-10-08,Pune,Grocery,Rice 10kg,1,850,10,765.0,Store
+ORD01369,2026-08-20,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01370,2026-04-14,Chennai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01371,2026-10-05,Mumbai,Home,Mixer,2,5200,0,10400.0,Online
+ORD01372,2026-08-29,Hyderabad,Electronics,Laptop,1,65000,5,61750.0,Store
+ORD01373,2026-10-04,Pune,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD01374,2026-06-21,Bengaluru,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01375,2026-06-22,Mumbai,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01376,2026-06-09,Mumbai,Home,Mixer,1,5200,0,5200.0,App
+ORD01377,2026-01-01,Bengaluru,Electronics,Phone,1,28000,0,28000.0,App
+ORD01378,2026-02-09,Bengaluru,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD01379,2026-07-19,Pune,Electronics,Phone,1,28000,10,25200.0,Store
+ORD01380,2026-03-08,Bengaluru,Home,Mixer,1,5200,0,5200.0,Store
+ORD01381,2026-02-28,Chennai,Fashion,Shoes,3,3500,0,10500.0,Online
+ORD01382,2026-10-25,Pune,Home,Mixer,2,5200,0,10400.0,App
+ORD01383,2026-05-07,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD01384,2026-04-29,Chennai,Home,Mixer,1,5200,10,4680.0,App
+ORD01385,2026-06-27,Pune,Home,Mixer,1,5200,5,4940.0,Online
+ORD01386,2026-03-08,Hyderabad,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01387,2026-03-21,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,App
+ORD01388,2026-03-29,Bengaluru,Electronics,Phone,1,28000,0,28000.0,App
+ORD01389,2026-10-21,Pune,Home,Mixer,1,5200,15,4420.0,App
+ORD01390,2026-08-14,Hyderabad,Electronics,Phone,1,28000,15,23800.0,Online
+ORD01391,2026-06-24,Hyderabad,Electronics,Phone,2,28000,0,56000.0,Online
+ORD01392,2026-11-18,Hyderabad,Grocery,Rice 10kg,1,850,10,765.0,App
+ORD01393,2026-02-08,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,App
+ORD01394,2026-04-22,Chennai,Electronics,Laptop,1,65000,0,65000.0,App
+ORD01395,2026-06-25,Bengaluru,Home,Mixer,1,5200,0,5200.0,App
+ORD01396,2026-02-04,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD01397,2026-09-06,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01398,2026-03-31,Hyderabad,Home,Mixer,1,5200,0,5200.0,Store
+ORD01399,2026-07-13,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01400,2026-10-30,Bengaluru,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01401,2026-10-13,Mumbai,Electronics,Phone,3,28000,15,71400.0,Online
+ORD01402,2026-01-20,Pune,Electronics,Laptop,1,65000,10,58500.0,App
+ORD01403,2026-11-02,Pune,Home,Mixer,2,5200,10,9360.0,Online
+ORD01404,2026-05-01,Mumbai,Home,Mixer,2,5200,15,8840.0,Online
+ORD01405,2026-07-23,Hyderabad,Electronics,Phone,1,28000,5,26600.0,App
+ORD01406,2026-04-23,Chennai,Electronics,Laptop,2,65000,5,123500.0,Store
+ORD01407,2026-02-24,Mumbai,Fashion,Shoes,3,3500,15,8925.0,App
+ORD01408,2026-06-02,Bengaluru,Electronics,Laptop,2,65000,5,123500.0,App
+ORD01409,2026-10-14,Bengaluru,Home,Mixer,3,5200,0,15600.0,Store
+ORD01410,2026-01-25,Hyderabad,Electronics,Laptop,1,65000,0,65000.0,Online
+ORD01411,2026-03-30,Hyderabad,Electronics,Phone,2,28000,10,50400.0,Store
+ORD01412,2026-07-31,Chennai,Fashion,Shoes,2,3500,0,7000.0,Store
+ORD01413,2026-08-07,Bengaluru,Electronics,Phone,1,28000,15,23800.0,App
+ORD01414,2026-10-16,Mumbai,Electronics,Phone,2,28000,15,47600.0,App
+ORD01415,2026-07-30,Mumbai,Fashion,Shoes,1,3500,15,2975.0,App
+ORD01416,2026-09-30,Pune,Home,Mixer,1,5200,15,4420.0,App
+ORD01417,2026-11-24,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01418,2026-10-26,Chennai,Grocery,Rice 10kg,1,850,15,722.5,Store
+ORD01419,2026-05-10,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01420,2026-07-18,Pune,Electronics,Laptop,1,65000,5,61750.0,App
+ORD01421,2026-01-05,Mumbai,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01422,2026-01-16,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01423,2026-09-07,Chennai,Electronics,Laptop,1,65000,10,58500.0,App
+ORD01424,2026-10-05,Pune,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01425,2026-02-25,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD01426,2026-09-12,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD01427,2026-04-06,Mumbai,Electronics,Laptop,3,65000,5,185250.0,Store
+ORD01428,2026-03-31,Mumbai,Home,Mixer,1,5200,5,4940.0,Store
+ORD01429,2026-08-19,Mumbai,Home,Mixer,1,5200,10,4680.0,Store
+ORD01430,2026-06-29,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01431,2026-02-10,Bengaluru,Fashion,Shoes,1,3500,5,3325.0,App
+ORD01432,2026-07-22,Mumbai,Home,Mixer,1,5200,5,4940.0,App
+ORD01433,2026-10-05,Pune,Home,Mixer,3,5200,15,13260.0,App
+ORD01434,2026-06-15,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Store
+ORD01435,2026-06-08,Chennai,Home,Mixer,1,5200,0,5200.0,Online
+ORD01436,2026-02-01,Mumbai,Home,Mixer,1,5200,10,4680.0,Online
+ORD01437,2026-10-18,Chennai,Home,Mixer,1,5200,10,4680.0,App
+ORD01438,2026-01-21,Pune,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD01439,2026-01-17,Bengaluru,Fashion,Shoes,1,3500,0,3500.0,Store
+ORD01440,2026-03-17,Pune,Fashion,Shoes,1,3500,5,3325.0,Online
+ORD01441,2026-06-05,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD01442,2026-02-11,Chennai,Fashion,Shoes,2,3500,0,7000.0,Online
+ORD01443,2026-02-02,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01444,2026-06-08,Mumbai,Fashion,Shoes,2,3500,10,6300.0,Store
+ORD01445,2026-07-13,Mumbai,Electronics,Laptop,2,65000,0,130000.0,Online
+ORD01446,2026-09-05,Chennai,Electronics,Phone,2,28000,15,47600.0,Online
+ORD01447,2026-11-22,Bengaluru,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01448,2026-08-02,Bengaluru,Electronics,Laptop,1,65000,15,55250.0,App
+ORD01449,2026-09-09,Chennai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01450,2026-08-24,Chennai,Fashion,Shoes,1,3500,5,3325.0,App
+ORD01451,2026-01-28,Mumbai,Electronics,Phone,1,28000,15,23800.0,Store
+ORD01452,2026-11-09,Mumbai,Fashion,Shoes,2,3500,5,6650.0,Online
+ORD01453,2026-08-07,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01454,2026-10-05,Mumbai,Electronics,Phone,1,28000,5,26600.0,App
+ORD01455,2026-03-20,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01456,2026-04-14,Bengaluru,Grocery,Rice 10kg,3,850,10,2295.0,Online
+ORD01457,2026-10-31,Mumbai,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01458,2026-05-29,Mumbai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD01459,2026-06-13,Bengaluru,Grocery,Rice 10kg,2,850,0,1700.0,App
+ORD01460,2026-08-08,Chennai,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD01461,2026-11-08,Chennai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01462,2026-11-15,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,App
+ORD01463,2026-02-01,Bengaluru,Grocery,Rice 10kg,3,850,0,2550.0,App
+ORD01464,2026-09-10,Mumbai,Home,Mixer,1,5200,0,5200.0,Online
+ORD01465,2026-05-20,Hyderabad,Grocery,Rice 10kg,2,850,0,1700.0,Store
+ORD01466,2026-04-09,Pune,Electronics,Laptop,2,65000,10,117000.0,Online
+ORD01467,2026-10-07,Mumbai,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01468,2026-06-04,Mumbai,Fashion,Shoes,2,3500,10,6300.0,App
+ORD01469,2026-11-21,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01470,2026-10-04,Mumbai,Grocery,Rice 10kg,2,850,0,1700.0,Online
+ORD01471,2026-09-20,Bengaluru,Electronics,Phone,1,28000,10,25200.0,App
+ORD01472,2026-05-29,Pune,Home,Mixer,3,5200,5,14820.0,Store
+ORD01473,2026-02-14,Hyderabad,Home,Mixer,1,5200,10,4680.0,Online
+ORD01474,2026-05-03,Chennai,Home,Mixer,1,5200,0,5200.0,Store
+ORD01475,2026-07-05,Hyderabad,Fashion,Shoes,2,3500,0,7000.0,App
+ORD01476,2026-01-21,Mumbai,Fashion,Shoes,1,3500,10,3150.0,App
+ORD01477,2026-11-20,Pune,Electronics,Laptop,1,65000,15,55250.0,Store
+ORD01478,2026-04-04,Hyderabad,Fashion,Shoes,1,3500,0,3500.0,Online
+ORD01479,2026-05-04,Chennai,Fashion,Shoes,1,3500,15,2975.0,Store
+ORD01480,2026-09-13,Pune,Electronics,Laptop,1,65000,0,65000.0,Store
+ORD01481,2026-09-08,Hyderabad,Electronics,Phone,1,28000,0,28000.0,Online
+ORD01482,2026-06-08,Bengaluru,Grocery,Rice 10kg,1,850,5,807.5,App
+ORD01483,2026-03-03,Bengaluru,Grocery,Rice 10kg,1,850,15,722.5,App
+ORD01484,2026-08-17,Chennai,Electronics,Phone,1,28000,15,23800.0,App
+ORD01485,2026-09-11,Mumbai,Home,Mixer,1,5200,0,5200.0,Online
+ORD01486,2026-08-30,Pune,Grocery,Rice 10kg,1,850,0,850.0,Online
+ORD01487,2026-10-05,Chennai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD01488,2026-02-22,Pune,Fashion,Shoes,1,3500,15,2975.0,App
+ORD01489,2026-07-11,Chennai,Electronics,Phone,2,28000,10,50400.0,App
+ORD01490,2026-06-05,Pune,Electronics,Laptop,1,65000,10,58500.0,Online
+ORD01491,2026-01-06,Hyderabad,Home,Mixer,1,5200,0,5200.0,Online
+ORD01492,2026-11-20,Pune,Grocery,Rice 10kg,1,850,5,807.5,Store
+ORD01493,2026-01-22,Bengaluru,Electronics,Phone,2,28000,5,53200.0,Store
+ORD01494,2026-09-21,Mumbai,Electronics,Phone,1,28000,0,28000.0,Store
+ORD01495,2026-10-11,Bengaluru,Home,Mixer,2,5200,5,9880.0,Store
+ORD01496,2026-03-08,Chennai,Fashion,Shoes,1,3500,5,3325.0,Store
+ORD01497,2026-05-18,Chennai,Electronics,Phone,2,28000,0,56000.0,Store
+ORD01498,2026-06-19,Pune,Home,Mixer,1,5200,0,5200.0,App
+ORD01499,2026-01-17,Hyderabad,Fashion,Shoes,1,3500,5,3325.0,App
+ORD01500,2026-07-03,Mumbai,Electronics,Phone,1,28000,5,26600.0,Store
