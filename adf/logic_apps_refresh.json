@@ -1,0 +1,1 @@
+{"name":"logicapp_refresh_sales_pipeline","trigger":{"type":"Recurrence","frequency":"Day","interval":1},"actions":[{"name":"Run_ADF_Pipeline","type":"Http","pipeline":"pl_retail_sales_daily"},{"name":"Check_Run_Status","type":"Until"},{"name":"Send_Alert","type":"SendEmail","on":"SuccessOrFailure"}]}
